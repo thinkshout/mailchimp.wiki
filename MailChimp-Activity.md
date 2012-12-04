@@ -8,6 +8,6 @@
 ## Enabled entities
 The enabled entities and their email property can be stored in a custom entity or in a serialized variable. I'm inclined to use entities. We have a clear example in what we're doing with Salesforce Mappings, although this is much simpler. So we'll need:
 * Custom entity, E.g., mailchimp_activity_entity, which would have the following properties:
-** entity type
-** bundle
-** email field/property
+  ** entity type
+  ** bundle
+  ** email field/property
