@@ -1,3 +1,8 @@
+### Sign up for a MailChimp API key
+http://mailchimp.com/
+
+To find your API key, click your username in the upper right, Account, Extras, API keys.
+
 ### Install the dev environment for MailChimp.
 In a folder in your home directory called Projects:
 `git clone https://github.com/thinkshout/mailchimp_dev.git`
@@ -8,6 +13,8 @@ Create a mysql database called mc7. Assuming username and password are both root
 
 From ~/Projects/mailchimp_dev:
 ./scripts/build.sh ~/Sites/mc7 root root mc7
+
+At http://mc7.dev/admin/config/services/mailchimp, paste in your MailChimp API key.
 
 ### Install drush-iq.
 https://www.drupal.org/project/drush_iq
