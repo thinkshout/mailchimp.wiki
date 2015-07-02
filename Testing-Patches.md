@@ -27,26 +27,32 @@ http://cgit.drupalcode.org/drush_iq/plain/README.txt?id=refs/heads/7.x-1.x
 As best you can, make sure nothing that's changed in the new code is being returned or set as a reference that will break something down the road.
 
 ### Look at the code.
-  formatting
-  typos
-  !empty vs. isset
-  weird characters
-  other stuff
+  -formatting
+  -typos
+  -!empty vs. isset
+  -weird characters
+  -other stuff
 
 ### Test the module functionality.
 On mailchimp.com, add a list and add a subscriber to that list.
+
 At http://mc7.dev/admin/config/services/mailchimp/lists, Refresh lists from Mailchimp.
+
 Add a signup form block:
 http://mc7.dev/admin/config/services/mailchimp/signup
-Put the sigunp form block in the footer (or wherever).
+
+Put the signup form block in the footer (or wherever).
+
 Use the form to subscribe with an email address you can check.
+
 Create a campaign:
 http://mc7.dev/admin/config/services/mailchimp/campaigns
+
 Send the campaign
 
 Now check that the fix still works.
 
 ### Nice to do:
-Add custom merge fields
-Get different with other settings each time
-Activities…?
+-Add custom merge fields
+-Get different with other settings each time
+-Activities…?
