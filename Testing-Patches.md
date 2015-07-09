@@ -14,7 +14,7 @@ Create a mysql database called mc7. Assuming username and password are both root
 From ~/Projects/mailchimp_dev:
 ./scripts/build.sh ~/Sites/mc7 root root mc7
 
-At http://mc7.dev/admin/config/services/mailchimp, paste in your MailChimp API key.
+At http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp, paste in your MailChimp API key.
 
 ### Install drush-iq.
 https://www.drupal.org/project/drush_iq
@@ -43,17 +43,17 @@ As best you can, make sure nothing that's changed in the new code is being retur
 ### Test the module functionality.
 On mailchimp.com, add a list and add a subscriber to that list.
 
-At http://mc7.dev/admin/config/services/mailchimp/lists, Refresh lists from Mailchimp.
+At http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp/lists, Refresh lists from Mailchimp.
 
 Add a signup form block:
-http://mc7.dev/admin/config/services/mailchimp/signup
+http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp/signup
 
 Put the signup form block in the footer (or wherever).
 
 Use the form to subscribe with an email address you can check.
 
 Create a campaign:
-http://mc7.dev/admin/config/services/mailchimp/campaigns
+http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp/campaigns
 
 Send the campaign
 
