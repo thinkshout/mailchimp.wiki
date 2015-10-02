@@ -9,6 +9,7 @@ In a folder in your home directory called Projects:
 
 Create a mysql database called mc7. Assuming username and password are both root:
 `mysql --u root --p` [root]
+
 `create database mc7`
 
 From ~/Projects/mailchimp_dev:
