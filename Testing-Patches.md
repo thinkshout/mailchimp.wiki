@@ -20,10 +20,6 @@ At http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp, paste in your
 Drush-iq helps creates branches and commits to help with review and pushing to drupal.org. It isn't necessary, but if your code will get more review before going to drupal.org, please create a branch. And commit formatting should follow the guidelines at the bottom of an issue page so that patch authors get attribution.
 https://www.drupal.org/project/drush_iq
 
-### Choose an issue. 
-I have a triage spreadsheet here and I'm happy to share access:
-https://docs.google.com/spreadsheets/d/1rAnDkEjyO-FhV0tzTDCD77FXv-fNGvnHAcSKlecszTU/edit#gid=0
-
 ### Reproduce the issue.
 Before you apply a patch, test that you have the original problem. If not, ask for more details about the conditions the bug was seen under.
 
