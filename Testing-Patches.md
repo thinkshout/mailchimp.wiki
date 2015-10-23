@@ -61,3 +61,6 @@ Now check that the fix still works.
 * Add custom merge fields
 * Get different with other settings each time
 * Activities…?
+
+### Webhooks
+To test webhooks, [set up ngrok](https://github.com/thinkshout/ts_build/wiki/Setting-up-ngrok). You ena ble a webhook by clicking a link at admin/config/services/mailchimp/lists. 
