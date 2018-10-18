@@ -1,19 +1,53 @@
 ### Sign up for a MailChimp API key
 http://mailchimp.com/
 
-To find your API key, click your username in the upper right, Account, Extras, API keys.
+### Local environment for Drupal 8
 
-### Install the dev environment for MailChimp.
-In a folder in your home directory called Projects:
-`git clone https://github.com/thinkshout/mailchimp_dev.git`
+First, download Drupal and install the Standard profile:
 
-Create a mysql database called mc7. Assuming username and password are both root:
-`mysql --u root --p` [root]
+```
+cd ~/Sites
+git clone https://git.drupal.org/project/drupal.git mailchimp-d8
+cd mailchimp-d8
+composer install
+drush si standard -y --db-url=sqlite://.db.sqlite
+```
 
-`create database mc7`
+Then download Mailchimp:
 
-From ~/Projects/mailchimp_dev:
-./scripts/build.sh ~/Sites/mc7 root root mc7
+```
+cd ~/Sites/mailchimp-d8
+git clone -b 8.x-1.x git@github.com:thinkshout/mailchimp.git modules/mailchimp
+cd modules/mailchimp
+git remote add drupalorg https://git.drupal.org/project/mailchimp.git
+```
+
+### Local environment for Drupal 7
+
+First, download Drupal and install the Standard profile:
+
+```
+cd ~/Sites
+git clone https://git.drupal.org/project/drupal.git mailchimp-d7
+cd mailchimp-d7
+git checkout 7.x
+drush si standard -y --db-url=sqlite://.db.sqlite
+```
+
+Then download Mailchimp and the required libraries:
+
+```
+cd ~/Sites/mailchimp-d7
+git clone -b 7.x-4.x git@github.com:thinkshout/mailchimp.git sites/all/modules/mailchimp
+git clone git@github.com:thinkshout/mailchimp-api-php.git sites/all/libraries/mailchimp
+drush en libraries mailchimp -y
+cd sites/all/modules/mailchimp
+git remote add drupalorg https://git.drupal.org/project/mailchimp.git
+cd ../../libraries/mailchimp
+composer install
+```
+
+### Configuring Mailchimp
 
 At http://[YOUR LOCAL SERVER URL]/admin/config/services/mailchimp, paste in your MailChimp API key.
 
