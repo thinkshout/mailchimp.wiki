@@ -19,7 +19,7 @@ Then download Mailchimp:
 cd ~/Sites/mailchimp-d8
 git clone -b 8.x-1.x git@github.com:thinkshout/mailchimp.git modules/mailchimp
 cd modules/mailchimp
-git remote add drupalorg https://git.drupal.org/project/mailchimp.git
+git remote add drupalorg git@git.drupal.org:project/mailchimp.git
 ```
 
 ### Local environment for Drupal 7
@@ -42,7 +42,7 @@ git clone -b 7.x-4.x git@github.com:thinkshout/mailchimp.git sites/all/modules/m
 git clone git@github.com:thinkshout/mailchimp-api-php.git sites/all/libraries/mailchimp
 drush en libraries mailchimp -y
 cd sites/all/modules/mailchimp
-git remote add drupalorg git@github.com:thinkshout/mailchimp.git
+git remote add drupalorg git@git.drupal.org:project/mailchimp.git
 cd ../../libraries/mailchimp
 composer install
 ```
