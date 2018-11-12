@@ -1,8 +1,18 @@
 ### Sign up for a MailChimp API key
 http://mailchimp.com/
 
-### Local environment for Drupal 8
+### Be a maintainer on Drupal.org
+Get maintainer permissions for mailchimp on drupal.org.
 
+### Add an ssh key
+1. log in on drupal.org
+2. go to 'My Dashboard'
+3. Profile
+4. SSH Keys
+5. Give it a title and paste in the public key
+Instructions are here https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/ and here's https://www.drupal.org/user/3578420/ssh-keys where you go to save the public key on Drupal.org. You can find it on your local using the command >cat ~/.ssh/id_rsa.pub | pbcopy
+
+### Local environment for Drupal 8
 First, download Drupal and install the Standard profile:
 
 ```
