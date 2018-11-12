@@ -21,9 +21,6 @@ cd modules
 git clone -b 8.x-1.x git@github.com:thinkshout/mailchimp.git contrib/mailchimp
 cd contrib/mailchimp
 git remote add drupalorg git@git.drupal.org:project/mailchimp.git
-cd lib
-git clone git@github.com:thinkshout/mailchimp-api-php.git
-drush en mailchimp -y
 ```
 
 The Drupal 8 branch is 8.x-1.x
