@@ -8,16 +8,16 @@ Before you apply a patch, test that you have the original problem. If not, ask f
 If you see the error, apply the patch. Here are the steps:
 
 Make sure you’re on the right branch.
-git checkout 8.x-1.x
+`git checkout 8.x-1.x`
 
 Download the patch you want to work with.
-wget https://www.drupal.org/files/issues/2018-09-19/mailchimp-fix-failing-automated-tests-2889772-15.patch
+`wget https://www.drupal.org/files/issues/2018-09-19/mailchimp-fix-failing-automated-tests-2889772-15.patch`
 
 Apply the patch.
 `git apply mailchimp-fix-failing-automated-tests-2889772-15.patch`
 
 Move the patch out of the way for checking changes in.
-mv mailchimp-fix-failing-automated-tests-2889772-15.patch ..
+`mv mailchimp-fix-failing-automated-tests-2889772-15.patch ..`
 
 ### Test that the patch solves problem.
 As best you can, make sure nothing that's changed in the new code is being returned or set as a reference that will break something down the road.
