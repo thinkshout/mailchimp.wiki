@@ -23,6 +23,8 @@ cd modules/contrib/mailchimp
 git remote add drupalorg git@git.drupal.org:project/mailchimp.git
 ```
 
+The Drupal 8 branch is 8.x-1.x
+
 ### Local environment for Drupal 7
 
 First, download Drupal and install the Standard profile:
@@ -35,6 +37,7 @@ git checkout 7.x
 drush si standard -y --db-url=sqlite://.db.sqlite
 ```
 
+The Drupal 7 branch is 7.x-4.x
 Then download Mailchimp and the required libraries:
 
 ```
