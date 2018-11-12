@@ -13,14 +13,17 @@ composer install
 drush si standard -y --db-url=sqlite://.db.sqlite
 ```
 
-Then download Mailchimp:
+Then download Mailchimp and the api library:
 
 ```
 cd ~/Sites/mailchimp-d8
 cd modules
 git clone -b 8.x-1.x git@github.com:thinkshout/mailchimp.git contrib/mailchimp
-cd modules/contrib/mailchimp
+cd contrib/mailchimp
 git remote add drupalorg git@git.drupal.org:project/mailchimp.git
+cd lib
+git clone git@github.com:thinkshout/mailchimp-api-php.git
+drush en mailchimp -y
 ```
 
 The Drupal 8 branch is 8.x-1.x
