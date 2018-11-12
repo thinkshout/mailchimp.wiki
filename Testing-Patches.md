@@ -14,7 +14,7 @@ Download the patch you want to work with.
 wget https://www.drupal.org/files/issues/2018-09-19/mailchimp-fix-failing-automated-tests-2889772-15.patch
 
 Apply the patch.
-git apply mailchimp-fix-failing-automated-tests-2889772-15.patch
+`git apply mailchimp-fix-failing-automated-tests-2889772-15.patch`
 
 Move the patch out of the way for checking changes in.
 mv mailchimp-fix-failing-automated-tests-2889772-15.patch ..
