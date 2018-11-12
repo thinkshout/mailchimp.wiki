@@ -1,7 +1,7 @@
 ### Sign up for a MailChimp API key
 http://mailchimp.com/
 
-### Be a maintainer on Drupal.org
+### Become a maintainer on Drupal.org
 Get maintainer permissions for mailchimp on drupal.org. You have to be git vetted user. Request it by following these directions https://www.drupal.org/node/1047190
 
 ### Add an ssh key
