@@ -1,5 +1,6 @@
 ### Important
 See https://github.com/thinkshout/mailchimp/wiki/Installation-for-Mailchimp-maintainer first
+The issue queue can be found here: https://www.drupal.org/project/issues/search/mailchimp
 
 ### Reproduce the issue.
 Before you apply a patch, test that you have the original problem. If not, ask for more details about the conditions the bug was seen under.
