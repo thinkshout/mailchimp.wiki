@@ -5,7 +5,7 @@ See https://github.com/thinkshout/mailchimp/wiki/Installation-for-Mailchimp-main
 Before you apply a patch, test that you have the original problem. If not, ask for more details about the conditions the bug was seen under.
 
 ### Apply the patch.
-If you see the error, apply the patch using git apply patchname.patch
+If you see the error, apply the patch. Here are the steps:
 
 Make sure you’re on the right branch.
 git checkout 8.x-1.x
