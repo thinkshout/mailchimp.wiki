@@ -38,6 +38,7 @@ drush si standard -y --db-url=sqlite://.db.sqlite
 ```
 
 The Drupal 7 branch is 7.x-4.x
+
 Then download Mailchimp and the required libraries:
 
 ```
