@@ -52,7 +52,7 @@ Now check that the fix still works.
 * Add custom merge fields
 * Get different with other settings each time
 * You might need to make a new patch. The naming convention is project-issuenum-commentnum.patch
-git diff HEAD > mailchimp-2889772-20.patch
+git diff HEAD > mailchimp-2889772-20.patch If a patch is too old to be applied, apply manually and save a patch with `reroll.patch` at the end of the name.
 * You might want to make an inter-diff, that is a diff between the original patch and your new patch.
 interdiff mailchimp-fix-failing-automated-tests-2889772-15.patch mailchimp-2889772-20.patch > inter-diff-2889772-15-20.txt
 
