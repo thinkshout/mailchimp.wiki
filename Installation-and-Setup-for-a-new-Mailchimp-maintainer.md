@@ -25,8 +25,14 @@ cd ~/Sites
 git clone https://git.drupal.org/project/drupal.git mailchimp-d8
 cd mailchimp-d8
 composer install
+```
+
+Setup a database. You can either do this using sqlite, but I haven't had good luck with this.
+```
 drush si standard -y --db-url=sqlite://.db.sqlite
 ```
+or you can do it with Sequel Pro. Create a new database then go to your local site: http://mailchimp-d8.localhost/ and go through the setup process.
+
 
 Then download Mailchimp and the api library:
 
