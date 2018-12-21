@@ -14,7 +14,7 @@ Instructions are here https://help.github.com/articles/adding-a-new-ssh-key-to-y
 
 ### Configure git
 Edit your git configuration if you have an “anonymous” config
-`git config user.email "rjacobsen0@gmail.com"`
+`git config user.email "myemail@email.com"`
 or edit your .git/config file. This page https://www.drupal.org/project/mailchimp/git-instructions is customized for you when you are logged in. You can make git config match what you see.
 
 ### Local environment for Drupal 8
